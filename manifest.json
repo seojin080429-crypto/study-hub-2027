@@ -1,7 +1,7 @@
 {
-  "name": "SEOARCH - 2027 수능자료 아카이브",
+  "name": "SEOARCH - 2027·2028 수능자료 아카이브",
   "short_name": "SEOARCH",
-  "description": "2027 수능대비 수험자료 아카이브 SEOARCH",
+  "description": "2027·2028 수능대비 수험자료 아카이브 SEOARCH",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
